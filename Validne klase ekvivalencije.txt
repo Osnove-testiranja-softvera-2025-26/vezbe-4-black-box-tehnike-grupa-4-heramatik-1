@@ -1,0 +1,9 @@
+Validne klase ekvivalencije:
+Uzecemo jednog predstavnika u opsegu od 0 do 1500 i njega cemo testirati.
+vKE1 [1, 1500.01] | predstavnik je 750, izlaz: postarina na posiljku naplacena 195.
+vKE2 [1500.01, 5000] | predstavnik je 3000, izlaz: postarina na posiljku naplacena 295.
+vKE3 [5000.01<] | predstavnik je 7500, izlaz: postarina na posiljku se ne naplacuje.
+
+Nevalidne klase ekvivalencije: 
+Uzecemo predstavnika jedne vrednosti van opsega od 0 do 1500.
+<=0, neki unos karaktera za vrednost porudzbine.
